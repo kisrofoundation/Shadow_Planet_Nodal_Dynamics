@@ -99,6 +99,21 @@ This repository is distributed under the Creative Commons Zero v1.0 Universal (C
 Support the independent scientific research and educational activities of Kisro Foundation.
 
 https://kisrofoundation.github.io/research-support-/
+
+## Scientific Disclaimer and Research Status
+
+The concepts presented in this repository, including the Dilaso Spiral Wave Force (DSWF) and the proposed Shadow Planet Nodal Dynamics, are exploratory theoretical hypotheses developed for independent research.
+
+At present, these concepts have not been experimentally verified or established as accepted physical mechanisms. They should not be interpreted as confirmed astronomical discoveries or as replacements for established gravitational, orbital or astrophysical models.
+
+The proposed DSWF propagation mechanism is considered separately from direct physical interactions with planets. Any possible relationship with planetary dynamics, stellar orientation or other astrophysical phenomena remains a subject for further investigation.
+
+The proposed models require mathematical development, observational assessment, independent analysis and reproducible testing before their scientific validity can be evaluated.
+
+Research position: Hypothesis-driven independent research, open to scientific discussion, critical examination and future verification.
+
+Author's Note: The purpose of this work is to encourage scientific enquiry into unexplored possibilities while maintaining a clear distinction between established scientific knowledge and proposed theoretical interpretations.
+
 ## Support Independent Research
 
 Support the scientific research and educational activities of Kisro Foundation.
