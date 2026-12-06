@@ -1,1 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite it as follows."
+title: "Shadow Planet Nodal Dynamics"
+abstract: >-
+An independent theoretical research framework exploring lunar nodal
+dynamics, Rahu-Ketu concepts, orbital geometry and hypothetical
+shadow phenomena. The work distinguishes established astronomical
+knowledge from proposed interpretations requiring further
+mathematical development and observational testing.
+authors:
 
+- family-names: Lalgi
+  given-names: Dineshkumar
+  affiliation: Kisro Foundation
+  version: 1.0.0
+  date-released: "2026-12-06"
+  doi: "10.5281/zenodo.24524311"
+  url: "https://github.com/kisrofoundation/Shadow_Planet_Nodal_Dynamics"
+  license: "CC0-1.0"
+  keywords:
+- Shadow Planet Nodal Dynamics
+- Rahu
+- Ketu
+- Lunar Nodes
+- Astronomy
+- Astrophysics
+- Cosmology
+- Orbital Dynamics
+- Dilaso Spiral Wave Force
+- DSWF
