@@ -109,8 +109,7 @@ Your voluntary support helps encourage
 independent scientific research.
 
 
-## citation this cite
-Lalgi, D. (2026). Shadow Planet Nodal Dynamics. Zenodo. https://doi.org/10.5281/zenodo.24524311
+
 
 
 
