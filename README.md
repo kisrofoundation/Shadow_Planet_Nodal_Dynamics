@@ -105,7 +105,9 @@ Support the scientific research and educational activities of Kisro Foundation.
 
 [Support Kisro Foundation](https://kisrofoundation.github.io/research-support-/)
 
-Your voluntary support helps encourage independent scientific research.
+Your voluntary support helps encourage 
+independent scientific research.
+Lalgi, D. (2026). Shadow Planet Nodal Dynamics. Zenodo. https://doi.org/10.5281/zenodo.24524311
 
 
 
