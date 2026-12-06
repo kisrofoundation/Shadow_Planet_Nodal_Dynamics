@@ -108,8 +108,13 @@ Support the scientific research and educational activities of Kisro Foundation.
 Your voluntary support helps encourage 
 independent scientific research.
 
+## 12. APA Citation (7th Edition)
 
+Lalgi, D. (2026). Shadow Planet Nodal Dynamics. Zenodo. https://doi.org/10.5281/zenodo.24524311
 
+## 13. BibTeX
+
+The BibTeX citation is available in the "references.bib" file in this repository.
 
 
 
