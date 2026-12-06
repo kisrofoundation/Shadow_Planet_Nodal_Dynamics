@@ -1,5 +1,6 @@
 # Shadow Planet Nodal Dynamics
 
+""DOI" (https://zenodo.org/badge/DOI/10.5281/zenodo.24524311.svg)" (https://doi.org/10.5281/zenodo.24524311)
 A Hypothetical Research Framework for Rahu–Ketu, Nodal Motion and Shadow Phenomena
 
 ## Author: Dineshkumar Lalgi
