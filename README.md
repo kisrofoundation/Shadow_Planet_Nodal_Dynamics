@@ -133,7 +133,7 @@ The BibTeX citation is available in the "references.bib" file in this repository
 
 ## Download Research Paper
 
-[Download Full Research Paper (PDF)](Rahu%20ketu%20research%20paper%2010.pdf)
+[Download Full Research Paper (PDF)](https://github.com/kisrofoundation/Shadow_Planet_Nodal_Dynamics/blob/main/Rahu%20ketu%20research%20paper%2010.pdf?raw=1)
 
 ## References
 
