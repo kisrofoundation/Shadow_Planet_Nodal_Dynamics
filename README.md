@@ -131,6 +131,8 @@ Lalgi, D. (2026). Shadow Planet Nodal Dynamics. Zenodo. https://doi.org/10.5281/
 
 The BibTeX citation is available in the "references.bib" file in this repository.
 
+## Download Research Paper
 
+[Download Full Research Paper (PDF)](Rahu%20ketu%20research%20paper%2010.pdf)
 
 
