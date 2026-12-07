@@ -1,7 +1,29 @@
 # Shadow Planet Nodal Dynamics
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24524311-blue)](https://doi.org/10.5281/zenodo.24524311)
+SHADOW PLANET NODAL DYNAMICS
 
+A Hypothetical Research Framework for Rahu–Ketu, Nodal Motion and Shadow Phenomena
+
+## Independent Research Publication
+
+Author: Dineshkumar Lalgi
+Affiliation: Kisro Foundation
+Research Area: Astronomy, Astrophysics and Cosmology
+
+""DOI" (https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24524311-blue)" (https://doi.org/10.5281/zenodo.24524311)
+
+"Download Research Paper (PDF)" (https://github.com/kisrofoundation/Shadow_Planet_Nodal_Dynamics/blob/main/Rahu%20ketu%20research%20paper%2010.pdf?raw=1)
+
+---
+
+## Research Overview
+
+An independent theoretical investigation exploring lunar nodal dynamics, orbital geometry and hypothetical shadow phenomena, with particular attention to the traditional concepts of Rahu and Ketu.
+
+Research Status: Exploratory Hypothesis – Not Experimentally Verified
+
+---
 A Hypothetical Research Framework for Rahu–Ketu, Nodal Motion and Shadow Phenomena
 
 ## Author: Dineshkumar Lalgi
