@@ -1,5 +1,15 @@
 # Shadow Planet Nodal Dynamics
 
+## Quick Navigation
+
+"Overview" (#1-overview) · "Research Objectives" (#2-research-objectives) · "Rahu-Ketu" (#3-rahu-and-ketu-astronomical-context) · "Hypothesis" (#4-shadow-planet-nodal-dynamics-hypothesis)
+
+"DSWF" (#5-relationship-with-dilaso-spiral-wave-force-dswf) · "Methodology" (#6-scientific-methodology) · "Disclaimer" (#7-scientific-disclaimer) · "Author" (#8-author-information)
+
+"Citation" (#9-citation) · "Licence" (#10-licence) · "Research Support" (#11-research-support) · "APA Citation" (#12-apa-citation-7th-edition) · "BibTeX" (#13-bibtex)
+
+---
+
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24524311-blue)](https://doi.org/10.5281/zenodo.24524311)
 
 ## SHADOW PLANET NODAL DYNAMICS
