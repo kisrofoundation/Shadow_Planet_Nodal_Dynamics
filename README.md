@@ -1,6 +1,6 @@
 # Shadow Planet Nodal Dynamics
 
-
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24524311-blue)](https://doi.org/10.5281/zenodo.24524311)
 
 A Hypothetical Research Framework for Rahu–Ketu, Nodal Motion and Shadow Phenomena
 
