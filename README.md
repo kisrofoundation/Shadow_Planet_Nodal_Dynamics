@@ -8,8 +8,6 @@ A Hypothetical Research Framework for Rahu–Ketu, Nodal Motion and Shadow Pheno
 Affiliation: Independent Researcher, Kisro Foundation
 Research Area: Astronomy, Astrophysics and Cosmology
 
-""DOI" (https://zenodo.org/badge/DOI/10.5281/zenodo.24524311.svg)" (https://doi.org/10.5281/zenodo.24524311)
-
 ## 1. Overview
 
 Shadow Planet Nodal Dynamics is an independent research framework exploring the possible relationship between nodal dynamics, orbital geometry and hypothetical shadow-like phenomena in celestial systems.
